@@ -1,0 +1,26 @@
+h1{
+    color: darkred;
+    text-align: center;   
+}
+p{
+    border: 3px;
+    border-style: solid;
+    border-color: cadetblue;
+}
+
+#head1{
+    background-color: aqua;
+}
+th,td,table{
+    border:3px solid red; 
+}
+
+.class2{
+    background-color: rgb(195, 149, 239);
+    border:3px solid black;
+    margin: 60px 40px;
+    padding: 20px;
+
+
+}
+
